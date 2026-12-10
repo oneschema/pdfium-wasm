@@ -1,5 +1,5 @@
 {
-  "tag": "chromium/8193",
-  "tarball_sha256": "52c8ff3dcc065439e3eb39244f25cec554768a4537a882adc42381c23475ade5",
-  "wasm_sha256": "1bf2f58f73f8e721ff038b866d334c6b9d0ad7c1d1f3ffc5879b3776294461ee"
+  "tag": "chromium/8206",
+  "tarball_sha256": "5241b8beb8eca3d8fc18f28da0968058ee261b1187eed5e6780cc5fb0792e8cb",
+  "wasm_sha256": "7ec07d83185ad5f4228be8086a892bf558e4863cd39a1e89af4eb7b36ddfea8d"
 }
